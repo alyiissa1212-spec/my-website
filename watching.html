@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>观影追剧 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html" class="active">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>观影追剧</h1>
+  <p>看过的、在看的、想看的</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">正在看</div></div>
+  <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">已看完</div></div>
+  <div class="stat-item"><div class="stat-num">5</div><div class="stat-label">想看</div></div>
+</div>
+
+<div class="tab-nav" id="watchTabs">
+  <button class="tab-btn active" data-tab="all">全部</button>
+  <button class="tab-btn" data-tab="watching">正在看</button>
+  <button class="tab-btn" data-tab="done">已看完</button>
+  <button class="tab-btn" data-tab="towatch">想看</button>
+</div>
+
+<div class="entries">
+
+  <div class="tab-panel active" id="tab-all">
+
+    <!-- ==== 新增追剧：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">
+          <img src="" alt="" style="display:none;">🎬
+        </div>
+        <div class="watch-info">
+          <h3>重启人生</h3>
+          <div class="watch-meta">
+            <span>日剧</span><span>2023</span><span class="rating">★★★★★</span>
+          </div>
+          <p class="entry-text">为了下辈子不变成食蚁兽，女主一次次重启人生。好笑又温暖，友情线太感人了。安藤樱演技炸裂。</p>
+          <div class="entry-tags"><span>日剧</span><span>治愈</span><span>奇幻</span><span>已看完</span></div>
+        </div>
+      </div>
+    </article>
+    <!-- ==== 追剧结束 ==== -->
+
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">
+          <img src="" alt="" style="display:none;">🎬
+        </div>
+        <div class="watch-info">
+          <h3>我的天才女友</h3>
+          <div class="watch-meta">
+            <span>意剧</span><span>2018-2024</span><span class="rating">★★★★★</span>
+          </div>
+          <p class="entry-text">两个那不勒斯女孩一生的友谊。看完原著再追剧，还原度超高。莉拉和莱农的选角太绝了。</p>
+          <div class="entry-tags"><span>意剧</span><span>文学改编</span><span>女性</span><span>已看完</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">
+          <img src="" alt="" style="display:none;">🎬
+        </div>
+        <div class="watch-info">
+          <h3>机器人之梦</h3>
+          <div class="watch-meta">
+            <span>动画电影</span><span>2023</span><span class="rating">★★★★☆</span>
+          </div>
+          <p class="entry-text">没有一句台词，但看完哭得不行。关于相遇和告别，关于人和人之间的羁绊。</p>
+          <div class="entry-tags"><span>动画</span><span>治愈</span><span>电影</span><span>想看</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="tab-panel" id="tab-watching">
+    <p style="color:var(--text-light); text-align:center; padding:40px;">还没有正在看的内容</p>
+  </div>
+
+  <div class="tab-panel" id="tab-done">
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">🎬</div>
+        <div class="watch-info">
+          <h3>重启人生</h3>
+          <div class="watch-meta"><span>日剧</span><span>2023</span><span class="rating">★★★★★</span></div>
+          <p class="entry-text">好笑又温暖，安藤樱演技炸裂。</p>
+        </div>
+      </div>
+    </article>
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">🎬</div>
+        <div class="watch-info">
+          <h3>我的天才女友</h3>
+          <div class="watch-meta"><span>意剧</span><span>2018-2024</span><span class="rating">★★★★★</span></div>
+          <p class="entry-text">两个那不勒斯女孩一生的友谊。</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-towatch">
+    <article class="entry-card">
+      <div class="watch-card">
+        <div class="watch-poster">🎬</div>
+        <div class="watch-info">
+          <h3>机器人之梦</h3>
+          <div class="watch-meta"><span>动画电影</span><span>2023</span><span class="rating">★★★★☆</span></div>
+          <p class="entry-text">没有一句台词，但看完哭得不行。</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

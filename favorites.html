@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>好物分享 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html" class="active">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>好物分享</h1>
+  <p>用了就回不去的好东西</p>
+</div>
+
+<div class="tab-nav" id="favTabs">
+  <button class="tab-btn active" data-tab="all">全部</button>
+  <button class="tab-btn" data-tab="home">家居生活</button>
+  <button class="tab-btn" data-tab="beauty">美妆护肤</button>
+  <button class="tab-btn" data-tab="food">零食饮品</button>
+</div>
+
+<div class="entries">
+
+  <div class="tab-panel active" id="tab-all">
+
+    <!-- ==== 新增好物：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">
+          <img src="" alt="" style="display:none;">🕯️
+        </div>
+        <div class="item-info">
+          <h3>木质调香薰蜡烛</h3>
+          <div class="item-meta">
+            <span class="stars">★★★★★</span>
+            <span>¥89</span>
+            <span>购于：🍑 观夏</span>
+          </div>
+          <p class="item-reason">雪松+檀木的味道，点上之后整个房间都安静下来了。扩香很好，一个能用两三个月。每天晚上看书的时候点着，幸福感拉满。</p>
+          <div class="entry-tags"><span>家居</span><span>香薰</span><span>提升幸福感</span></div>
+        </div>
+      </div>
+    </article>
+    <!-- ==== 好物结束 ==== -->
+
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">
+          <img src="" alt="" style="display:none;">☕
+        </div>
+        <div class="item-info">
+          <h3>手冲咖啡套装</h3>
+          <div class="item-meta">
+            <span class="stars">★★★★☆</span>
+            <span>¥199</span>
+            <span>购于：🍑 HARIO</span>
+          </div>
+          <p class="item-reason">入门手冲必备套装，滤杯+手冲壶+分享壶一步到位。周末早上冲一杯，比星巴克好喝。</p>
+          <div class="entry-tags"><span>咖啡</span><span>厨房</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">
+          <img src="" alt="" style="display:none;">💄
+        </div>
+        <div class="item-info">
+          <h3>豆沙色哑光唇釉</h3>
+          <div class="item-meta">
+            <span class="stars">★★★★★</span>
+            <span>¥69</span>
+            <span>购于：🍑 完美日记</span>
+          </div>
+          <p class="item-reason">百搭的豆沙色，日常通勤和约会都能用。不拔干不显唇纹，性价比超高。</p>
+          <div class="entry-tags"><span>美妆</span><span>唇釉</span><span>平价好物</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="tab-panel" id="tab-home">
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">🕯️</div>
+        <div class="item-info">
+          <h3>木质调香薰蜡烛</h3>
+          <div class="item-meta"><span class="stars">★★★★★</span><span>¥89</span></div>
+          <p class="item-reason">雪松+檀木的味道，点上之后整个房间都安静下来了。</p>
+        </div>
+      </div>
+    </article>
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">☕</div>
+        <div class="item-info">
+          <h3>手冲咖啡套装</h3>
+          <div class="item-meta"><span class="stars">★★★★☆</span><span>¥199</span></div>
+          <p class="item-reason">入门手冲必备套装，周末早上冲一杯很幸福。</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-beauty">
+    <article class="entry-card">
+      <div class="item-card">
+        <div class="item-photo">💄</div>
+        <div class="item-info">
+          <h3>豆沙色哑光唇釉</h3>
+          <div class="item-meta"><span class="stars">★★★★★</span><span>¥69</span></div>
+          <p class="item-reason">百搭豆沙色，日常通勤约会都能用，性价比超高。</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-food">
+    <p style="color:var(--text-light); text-align:center; padding:40px;">还没有内容，快来分享好吃的零食吧</p>
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

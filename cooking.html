@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>菜谱 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html" class="active">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>菜谱</h1>
+  <p>下厨记录 & 成品展示</p>
+</div>
+
+<!-- 统计条 -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">12</div><div class="stat-label">做过道菜</div></div>
+  <div class="stat-item"><div class="stat-num">5</div><div class="stat-label">拿手菜</div></div>
+  <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">最近30天</div></div>
+</div>
+
+<!-- 拿手菜精选 -->
+<div class="featured-section">
+  <h3>我的拿手菜</h3>
+  <div class="featured-cards">
+    <div class="featured-card">
+      <div class="entry-image" style="background:#eef3ee; min-height:160px; display:flex; align-items:center; justify-content:center; font-size:40px;">🍖</div>
+      <div class="featured-card-body"><h4>番茄牛腩煲</h4><p>下饭神器，朋友来必做</p></div>
+    </div>
+    <div class="featured-card">
+      <div class="entry-image" style="background:#eef3ee; min-height:160px; display:flex; align-items:center; justify-content:center; font-size:40px;">🥟</div>
+      <div class="featured-card-body"><h4>手工水饺</h4><p>从擀皮到包馅全手工</p></div>
+    </div>
+    <div class="featured-card">
+      <div class="entry-image" style="background:#eef3ee; min-height:160px; display:flex; align-items:center; justify-content:center; font-size:40px;">🍰</div>
+      <div class="featured-card-body"><h4>提拉米苏</h4><p>零失败，每次都光盘</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- 标签切换 -->
+<div class="tab-nav" id="cookingTabs">
+  <button class="tab-btn active" data-tab="all">全部</button>
+  <button class="tab-btn" data-tab="home">家常菜</button>
+  <button class="tab-btn" data-tab="bake">烘焙甜点</button>
+  <button class="tab-btn" data-tab="soup">汤品面食</button>
+</div>
+
+<div class="entries">
+
+  <!-- 全部 -->
+  <div class="tab-panel active" id="tab-all">
+
+    <!-- ==== 新增菜谱：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="entry-date">2026年5月3日</div>
+      <h2 class="entry-title">番茄牛腩煲</h2>
+      <div class="recipe-meta">
+        <span>⏱ 60分钟</span><span>难度：中等</span><span class="stars">★★★★★</span>
+      </div>
+      <img class="entry-image" src="" alt="成品图" style="background:#eef3ee; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <div class="recipe-section">
+        <h4>食材</h4>
+        <p class="entry-text">牛腩 500g、番茄 3个、洋葱半个、姜片、料酒、生抽、番茄酱</p>
+      </div>
+      <div class="recipe-section">
+        <h4>步骤</h4>
+        <p class="entry-text">1. 牛腩焯水去血沫，番茄切块<br>2. 炒香洋葱姜片，下番茄炒出汁<br>3. 加牛腩、料酒、生抽、番茄酱，加热水没过食材<br>4. 小火炖 40 分钟，大火收汁，出锅！</p>
+      </div>
+      <div class="entry-tags"><span>肉食</span><span>下饭</span><span>家常</span></div>
+    </article>
+    <!-- ==== 菜谱结束 ==== -->
+
+    <article class="entry-card">
+      <div class="entry-date">2026年4月28日</div>
+      <h2 class="entry-title">提拉米苏</h2>
+      <div class="recipe-meta">
+        <span>⏱ 30分钟 + 冷藏4小时</span><span>难度：简单</span><span class="stars">★★★★☆</span>
+      </div>
+      <img class="entry-image" src="" alt="成品图" style="background:#eef3ee; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <div class="recipe-section">
+        <h4>食材</h4>
+        <p class="entry-text">马斯卡彭奶酪 250g、手指饼干 1包、浓缩咖啡、可可粉、鸡蛋 2个、细砂糖 40g</p>
+      </div>
+      <div class="recipe-section">
+        <h4>步骤</h4>
+        <p class="entry-text">1. 蛋黄加糖打发至浓稠，混合马斯卡彭搅匀<br>2. 蛋白打发至硬性发泡，翻拌入奶酪糊<br>3. 手指饼干快速蘸咖啡液，铺一层饼干一层奶酪糊<br>4. 冷藏 4 小时以上，吃之前筛可可粉</p>
+      </div>
+      <div class="entry-tags"><span>甜点</span><span>意式</span><span>免烤</span></div>
+    </article>
+
+  </div>
+
+  <!-- 家常菜 -->
+  <div class="tab-panel" id="tab-home">
+    <article class="entry-card">
+      <div class="entry-date">2026年5月3日</div>
+      <h2 class="entry-title">番茄牛腩煲</h2>
+      <div class="recipe-meta">
+        <span>⏱ 60分钟</span><span>难度：中等</span><span class="stars">★★★★★</span>
+      </div>
+      <img class="entry-image" src="" alt="成品图" style="background:#eef3ee; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <div class="recipe-section"><h4>食材</h4><p class="entry-text">牛腩 500g、番茄 3个、洋葱半个、姜片、料酒、生抽、番茄酱</p></div>
+      <div class="recipe-section"><h4>步骤</h4><p class="entry-text">1. 牛腩焯水去血沫，番茄切块 2. 炒香洋葱姜片，下番茄炒出汁 3. 加牛腩和调料，加水没过，小火炖 40 分钟 4. 大火收汁出锅</p></div>
+      <div class="entry-tags"><span>肉食</span><span>下饭</span></div>
+    </article>
+  </div>
+
+  <!-- 烘焙甜点 -->
+  <div class="tab-panel" id="tab-bake">
+    <article class="entry-card">
+      <div class="entry-date">2026年4月28日</div>
+      <h2 class="entry-title">提拉米苏</h2>
+      <div class="recipe-meta">
+        <span>⏱ 30分钟 + 冷藏4小时</span><span>难度：简单</span><span class="stars">★★★★☆</span>
+      </div>
+      <img class="entry-image" src="" alt="成品图" style="background:#eef3ee; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <div class="recipe-section"><h4>食材</h4><p class="entry-text">马斯卡彭奶酪 250g、手指饼干、浓缩咖啡、可可粉、鸡蛋、细砂糖</p></div>
+      <div class="recipe-section"><h4>步骤</h4><p class="entry-text">1. 蛋黄加糖打发，混入马斯卡彭 2. 蛋白打发，翻拌入奶酪糊 3. 手指饼干蘸咖啡液，一层饼干一层糊 4. 冷藏4小时，撒可可粉</p></div>
+      <div class="entry-tags"><span>甜点</span><span>免烤</span></div>
+    </article>
+  </div>
+
+  <!-- 汤品面食 -->
+  <div class="tab-panel" id="tab-soup">
+    <article class="entry-card">
+      <div class="entry-date">2026年4月20日</div>
+      <h2 class="entry-title">手工水饺</h2>
+      <div class="recipe-meta">
+        <span>⏱ 90分钟</span><span>难度：中等</span><span class="stars">★★★★★</span>
+      </div>
+      <img class="entry-image" src="" alt="成品图" style="background:#eef3ee; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <div class="recipe-section"><h4>食材</h4><p class="entry-text">面粉 300g、猪肉馅 250g、白菜、葱姜、生抽、香油、盐</p></div>
+      <div class="recipe-section"><h4>步骤</h4><p class="entry-text">1. 面粉加水揉成面团，醒 30 分钟 2. 白菜剁碎挤水，和肉馅调味拌匀 3. 擀皮包馅 4. 水开下饺子，浮起后再煮 3 分钟</p></div>
+      <div class="entry-tags"><span>面食</span><span>中式</span></div>
+    </article>
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

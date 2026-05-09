@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灵感 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html" class="active">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>灵感</h1>
+  <p>一闪而过的好点子，都放在这里</p>
+</div>
+
+<div class="tab-nav" id="inspirationTabs">
+  <button class="tab-btn active" data-tab="all">全部</button>
+  <button class="tab-btn" data-tab="learn">想学的</button>
+  <button class="tab-btn" data-tab="design">设计参考</button>
+  <button class="tab-btn" data-tab="places">想去的地方</button>
+</div>
+
+<div class="entries">
+
+  <div class="tab-panel active" id="tab-all">
+
+    <!-- ==== 新增灵感：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="entry-date">2026年5月5日</div>
+      <h2 class="entry-title">想学水彩画</h2>
+      <img class="entry-image" src="" alt="参考图" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">在小红书上看到好多水彩花卉，好美！打算报个体验课试试看。</p>
+      <p class="entry-text" style="margin-top:8px; font-size:13px; color:var(--text-light);">来源：小红书 @画画的Luna</p>
+      <div class="entry-tags"><span>画画</span><span>想学</span><span>水彩</span></div>
+    </article>
+    <!-- ==== 灵感结束 ==== -->
+
+    <article class="entry-card">
+      <div class="entry-date">2026年4月27日</div>
+      <h2 class="entry-title">一家很美的咖啡馆</h2>
+      <img class="entry-image" src="" alt="咖啡馆" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">门口放满了植物，阳光透过玻璃洒进来，氛围很好。下次想在这里待一个下午。</p>
+      <div class="entry-tags"><span>咖啡馆</span><span>探店</span><span>想去</span></div>
+    </article>
+
+    <article class="entry-card">
+      <div class="entry-date">2026年4月20日</div>
+      <h2 class="entry-title">给家里加一点绿色的设计灵感</h2>
+      <img class="entry-image" src="" alt="设计参考" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">看到一张阳台花园的设计图，想要在阳台做一个垂直绿植墙。木质花架 + 垂吊植物 + 串灯。</p>
+      <div class="entry-tags"><span>家居</span><span>绿植</span><span>设计</span></div>
+    </article>
+
+  </div>
+
+  <div class="tab-panel" id="tab-learn">
+    <article class="entry-card">
+      <div class="entry-date">2026年5月5日</div>
+      <h2 class="entry-title">想学水彩画</h2>
+      <img class="entry-image" src="" alt="参考图" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">在小红书上看到好多水彩花卉，好美！打算报个体验课试试看。</p>
+      <div class="entry-tags"><span>画画</span><span>想学</span></div>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-design">
+    <article class="entry-card">
+      <div class="entry-date">2026年4月20日</div>
+      <h2 class="entry-title">阳台绿植墙设计灵感</h2>
+      <img class="entry-image" src="" alt="设计参考" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">木质花架 + 垂吊植物 + 串灯，打造一个小森林角落。</p>
+      <div class="entry-tags"><span>家居</span><span>绿植</span></div>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-places">
+    <article class="entry-card">
+      <div class="entry-date">2026年4月27日</div>
+      <h2 class="entry-title">一家很美的咖啡馆</h2>
+      <img class="entry-image" src="" alt="咖啡馆" style="background:#eff1f6; min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">门口放满了植物，阳光透过玻璃洒进来，氛围很好。</p>
+      <div class="entry-tags"><span>咖啡馆</span><span>探店</span></div>
+    </article>
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

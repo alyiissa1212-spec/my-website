@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手工 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html" class="active">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>手工</h1>
+  <p>动手创造的快乐</p>
+</div>
+
+<div class="tab-nav" id="craftsTabs">
+  <button class="tab-btn active" data-tab="all">全部</button>
+  <button class="tab-btn" data-tab="knit">编织</button>
+  <button class="tab-btn" data-tab="paint">绘画</button>
+  <button class="tab-btn" data-tab="diy">手工小物</button>
+</div>
+
+<div class="entries">
+
+  <div class="tab-panel active" id="tab-all">
+
+    <!-- ==== 新增手工作品：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="entry-date">2026年5月4日</div>
+      <h2 class="entry-title">第一条手织围巾</h2>
+      <div class="recipe-meta">
+        <span>⏱ 耗时：两周</span><span>难度：中等</span>
+      </div>
+      <div class="craft-photos">
+        <img class="entry-image" src="" alt="成品图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="过程图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+      </div>
+      <div class="recipe-section">
+        <h4>材料</h4>
+        <p class="entry-text">羊绒毛线 3团、4.5mm棒针</p>
+      </div>
+      <p class="entry-text">跟着B站教程学的，开头拆了好几次，最后终于织完了！虽然有点歪歪扭扭，但戴上的时候超有成就感。</p>
+      <div class="entry-tags"><span>编织</span><span>围巾</span><span>第一个</span></div>
+    </article>
+    <!-- ==== 手工结束 ==== -->
+
+    <article class="entry-card">
+      <div class="entry-date">2026年4月15日</div>
+      <h2 class="entry-title">水彩花卉练习</h2>
+      <div class="craft-photos">
+        <img class="entry-image" src="" alt="成品图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="过程图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+      </div>
+      <div class="recipe-section">
+        <h4>材料</h4>
+        <p class="entry-text">樱花固体水彩 12色、水彩纸 300g、自来水笔</p>
+      </div>
+      <p class="entry-text">第一次尝试画花卉，比想象中难很多。水分控制是关键，画了三张才有一张能看的。</p>
+      <div class="entry-tags"><span>绘画</span><span>水彩</span><span>练习</span></div>
+    </article>
+
+  </div>
+
+  <div class="tab-panel" id="tab-knit">
+    <article class="entry-card">
+      <div class="entry-date">2026年5月4日</div>
+      <h2 class="entry-title">第一条手织围巾</h2>
+      <div class="craft-photos">
+        <img class="entry-image" src="" alt="成品图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="过程图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+      </div>
+      <div class="recipe-section"><h4>材料</h4><p class="entry-text">羊绒毛线 3团、4.5mm棒针</p></div>
+      <p class="entry-text">跟着B站教程学的，开头拆了好几次，最后终于织完了！</p>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-paint">
+    <article class="entry-card">
+      <div class="entry-date">2026年4月15日</div>
+      <h2 class="entry-title">水彩花卉练习</h2>
+      <div class="craft-photos">
+        <img class="entry-image" src="" alt="成品图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="过程图" style="background:#eef4f2; min-height:200px; display:flex; align-items:center; justify-content:center;">
+      </div>
+      <div class="recipe-section"><h4>材料</h4><p class="entry-text">樱花固体水彩 12色、水彩纸 300g</p></div>
+      <p class="entry-text">第一次尝试画花卉，水分控制是关键。</p>
+    </article>
+  </div>
+
+  <div class="tab-panel" id="tab-diy">
+    <p style="color:var(--text-light); text-align:center; padding:40px;">还没有内容，快来记录第一个手工作品吧</p>
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

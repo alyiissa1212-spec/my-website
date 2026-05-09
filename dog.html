@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>狗狗 - 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html">个人</a></li>
+      <li><a href="dog.html" class="active">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1>狗狗</h1>
+  <p>我家毛孩子的专属档案</p>
+</div>
+
+<!-- ===== 档案区 ===== -->
+<div class="dog-profile">
+
+  <!-- 头像 + 名字 -->
+  <div class="dog-profile-top">
+    <div class="dog-avatar">
+      <!-- 把 src="" 换成狗狗的照片链接 -->
+      <img src="" alt="Mocha" style="display:none;">
+      🐕
+    </div>
+    <div class="dog-name-block">
+      <h2>Mocha</h2>
+      <p>一只快乐的小泰迪</p>
+    </div>
+  </div>
+
+  <!-- 基本信息表 -->
+  <table class="info-table">
+    <tr><td>姓名</td><td>Mocha</td><td>品种</td><td>泰迪</td></tr>
+    <tr><td>生日</td><td>2023年12月4日</td><td>到家日</td><td>2024年2月3日</td></tr>
+    <tr><td>性别</td><td>男生</td><td>体重</td><td>4.5kg</td></tr>
+    <tr><td>毛色</td><td>棕色</td><td></td><td></td></tr>
+  </table>
+
+  <!-- 性格 & 喜好 -->
+  <div class="personality-card">
+    <h4>性格</h4>
+    <div class="personality-tags">
+      <span>活泼</span><span>粘人</span><span>贪吃</span><span>好奇</span><span>胆小</span>
+    </div>
+    <div class="love-list">
+      <p><span class="label">最爱</span>鸡肉干 · 球球 · 晒太阳 · 遛弯 · 被摸肚子</p>
+      <p><span class="label">不爱</span>洗澡 · 剪指甲 · 打雷 · 吸尘器</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 标签页切换 ===== -->
+<div class="tab-nav" id="dogTabs">
+  <button class="tab-btn active" data-tab="diary">日记</button>
+  <button class="tab-btn" data-tab="health">健康</button>
+  <button class="tab-btn" data-tab="photos">每月照片</button>
+  <button class="tab-btn" data-tab="daily">日常花销</button>
+</div>
+
+<!-- ===== 标签内容区 ===== -->
+<div class="entries">
+
+  <!-- 日记 -->
+  <div class="tab-panel active" id="tab-diary">
+
+    <!-- ==== 新增日记：复制下面这段 ==== -->
+    <article class="entry-card">
+      <div class="entry-date">2026年5月1日</div>
+      <h2 class="entry-title">第一次去公园玩</h2>
+      <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">今天天气特别好，带它去了附近的公园。追着蝴蝶跑了好几圈，累得回家倒头就睡。</p>
+      <div class="entry-tags"><span>日常</span><span>户外</span></div>
+    </article>
+    <!-- ==== 日记结束 ==== -->
+
+    <article class="entry-card">
+      <div class="entry-date">2026年4月25日</div>
+      <h2 class="entry-title">新玩具到了</h2>
+      <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:300px; display:flex; align-items:center; justify-content:center;">
+      <p class="entry-text">给它买了一个新的球，开心得不得了，叼着满屋跑。</p>
+      <div class="entry-tags"><span>玩具</span></div>
+    </article>
+
+  </div>
+
+  <!-- 健康 -->
+  <div class="tab-panel" id="tab-health">
+
+    <!-- 疫苗 -->
+    <div class="accordion open">
+      <button class="accordion-header">
+        <span>疫苗</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>疫苗名称</th><th>医院</th><th>下次接种</th></tr>
+          <tr><td>2026-01-10</td><td>狂犬疫苗</td><td>瑞鹏宠物医院</td><td>2027年1月</td></tr>
+          <tr><td>2025-08-15</td><td>卫佳捌（八联）</td><td>瑞鹏宠物医院</td><td>2026年8月</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 驱虫 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>驱虫</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>类型</th><th>药品</th><th>备注</th></tr>
+          <tr><td>2026-04-15</td><td>体内驱虫</td><td>拜耳驱虫药</td><td>3个月一次</td></tr>
+          <tr><td>2026-04-01</td><td>体外驱虫</td><td>福来恩滴剂</td><td>每月一次</td></tr>
+          <tr><td>2026-03-01</td><td>体外驱虫</td><td>福来恩滴剂</td><td>—</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 卫生清洁 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>卫生清洁</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <div class="sub-tags">
+          <span class="sub-tag">洗澡</span><span class="sub-tag">梳毛</span><span class="sub-tag">洗耳</span><span class="sub-tag">剪指甲</span><span class="sub-tag">刷牙</span>
+        </div>
+        <table class="health-table">
+          <tr><th>日期</th><th>项目</th><th>地点</th><th>备注</th></tr>
+          <tr><td>2026-05-01</td><td>洗澡</td><td>在家</td><td>用了新买的宠物香波，毛好顺</td></tr>
+          <tr><td>2026-04-28</td><td>梳毛 + 剪指甲</td><td>在家</td><td>指甲有点长了</td></tr>
+          <tr><td>2026-04-20</td><td>洗澡 + 洗耳</td><td>宠物店</td><td>耳朵有点脏，注意清洁</td></tr>
+          <tr><td>2026-04-10</td><td>刷牙</td><td>在家</td><td>鸡肉味牙膏，不太配合</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 体检 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>体检记录</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>项目</th><th>医院</th><th>结果</th></tr>
+          <tr><td>2026-03-15</td><td>年度体检</td><td>瑞鹏宠物医院</td><td>一切正常，牙齿有点黄</td></tr>
+          <tr><td>2025-09-20</td><td>洗牙</td><td>瑞鹏宠物医院</td><td>麻醉洗牙，恢复良好</td></tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 每月照片 -->
+  <div class="tab-panel" id="tab-photos">
+    <article class="entry-card">
+      <h2 class="entry-title">2026年5月</h2>
+      <div class="photo-grid">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+      </div>
+    </article>
+    <article class="entry-card">
+      <h2 class="entry-title">2026年4月</h2>
+      <div class="photo-grid">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+        <img class="entry-image" src="" alt="照片" style="background:#faf0e8; min-height:160px; display:flex; align-items:center; justify-content:center;">
+      </div>
+    </article>
+  </div>
+
+  <!-- 日常花销 -->
+  <div class="tab-panel" id="tab-daily">
+
+    <!-- 花销占比图 -->
+    <article class="entry-card">
+      <h2 class="entry-title" style="margin-bottom:12px;">花销占比</h2>
+      <div class="spending-chart">
+        <div class="spending-donut">
+          <svg width="180" height="180" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#ede5e2" stroke-width="28"/>
+            <!-- 医疗 568 (40.2%) -->
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#c9a0a0" stroke-width="28"
+              stroke-dasharray="176.8 440" stroke-dashoffset="0"
+              transform="rotate(-90 100 100)"/>
+            <!-- 狗粮 396 (28.1%) -->
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#c9a590" stroke-width="28"
+              stroke-dasharray="123.6 440" stroke-dashoffset="-176.8"
+              transform="rotate(-90 100 100)"/>
+            <!-- 美容清洁 256 (18.1%) -->
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#9aaf9e" stroke-width="28"
+              stroke-dasharray="79.6 440" stroke-dashoffset="-300.4"
+              transform="rotate(-90 100 100)"/>
+            <!-- 零食 105 (7.4%) -->
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#a0a8be" stroke-width="28"
+              stroke-dasharray="32.5 440" stroke-dashoffset="-380"
+              transform="rotate(-90 100 100)"/>
+            <!-- 玩具 86 (6.1%) -->
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#b0a0be" stroke-width="28"
+              stroke-dasharray="26.8 440" stroke-dashoffset="-412.5"
+              transform="rotate(-90 100 100)"/>
+          </svg>
+          <div class="spending-total">总花销 ¥1,411</div>
+        </div>
+        <div class="spending-legend">
+          <div class="spending-legend-item"><span class="spending-dot" style="background:#c9a0a0;"></span>医疗 ¥568</div>
+          <div class="spending-legend-item"><span class="spending-dot" style="background:#c9a590;"></span>狗粮 ¥396</div>
+          <div class="spending-legend-item"><span class="spending-dot" style="background:#9aaf9e;"></span>美容清洁 ¥256</div>
+          <div class="spending-legend-item"><span class="spending-dot" style="background:#a0a8be;"></span>零食 ¥105</div>
+          <div class="spending-legend-item"><span class="spending-dot" style="background:#b0a0be;"></span>玩具 ¥86</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 狗粮 -->
+    <div class="accordion open">
+      <button class="accordion-header">
+        <span>狗粮</span><span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>品牌/品类</th><th>规格</th><th>金额</th><th>备注</th></tr>
+          <tr><td>2026-05-01</td><td>渴望无谷鸡肉</td><td>2kg</td><td>¥198</td><td>适口性很好</td></tr>
+          <tr><td>2026-03-28</td><td>渴望无谷鸡肉</td><td>2kg</td><td>¥198</td><td>—</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 零食 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>零食</span><span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>名称</th><th>数量</th><th>金额</th><th>爱吃程度</th></tr>
+          <tr><td>2026-04-25</td><td>鸡肉干</td><td>500g</td><td>¥45</td><td>⭐⭐⭐⭐⭐</td></tr>
+          <tr><td>2026-04-10</td><td>磨牙棒</td><td>10根</td><td>¥32</td><td>⭐⭐⭐</td></tr>
+          <tr><td>2026-03-20</td><td>羊奶布丁</td><td>15颗</td><td>¥28</td><td>⭐⭐⭐⭐⭐</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 玩具 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>玩具</span><span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>名称</th><th>金额</th><th>状态</th></tr>
+          <tr><td>2026-04-25</td><td>耐咬球 ×2</td><td>¥36</td><td>最爱！天天叼着</td></tr>
+          <tr><td>2026-03-15</td><td>绳结玩具</td><td>¥22</td><td>偶尔玩玩</td></tr>
+          <tr><td>2026-02-10</td><td>会叫的布偶</td><td>¥28</td><td>已咬烂😂</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 美容/清洁 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>美容清洁</span><span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>项目</th><th>地点</th><th>金额</th></tr>
+          <tr><td>2026-04-28</td><td>洗澡 + 剪毛</td><td>宠物店</td><td>¥120</td></tr>
+          <tr><td>2026-03-25</td><td>洗澡</td><td>宠物店</td><td>¥80</td></tr>
+          <tr><td>2026-03-10</td><td>宠物香波</td><td>淘宝</td><td>¥56</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 医疗 -->
+    <div class="accordion">
+      <button class="accordion-header">
+        <span>医疗</span><span class="arrow">▼</span>
+      </button>
+      <div class="accordion-body">
+        <table class="health-table">
+          <tr><th>日期</th><th>项目</th><th>医院</th><th>金额</th></tr>
+          <tr><td>2026-04-15</td><td>体内驱虫药</td><td>宠物医院</td><td>¥68</td></tr>
+          <tr><td>2026-03-15</td><td>年度体检</td><td>瑞鹏宠物医院</td><td>¥380</td></tr>
+          <tr><td>2026-01-10</td><td>狂犬疫苗</td><td>瑞鹏宠物医院</td><td>¥120</td></tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt=""></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

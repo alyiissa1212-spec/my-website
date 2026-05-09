@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人 — 我的小世界</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">My Little World</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="personal.html" class="active">个人</a></li>
+      <li><a href="dog.html">狗狗</a></li>
+      <li><a href="cooking.html">菜谱</a></li>
+      <li><a href="outfits.html">穿搭</a></li>
+      <li><a href="inspiration.html">灵感</a></li>
+      <li><a href="favorites.html">好物</a></li>
+      <li><a href="watching.html">追剧</a></li>
+      <li><a href="crafts.html">手工</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="菜单">&#9776;</button>
+  </div>
+</nav>
+
+<!-- 个人信息头部 -->
+<div class="about-header">
+  <div class="about-avatar" role="img" aria-label="头像">🐣</div>
+  <h1 class="about-name">许小全</h1>
+  <div class="about-badges">
+    <span>2000.08</span>
+    <span>INTP</span>
+  </div>
+  <div class="about-actions">
+    <button class="act-btn" aria-label="微博">📢</button>
+    <button class="act-btn" aria-label="抖音">🎵</button>
+    <button class="act-btn" aria-label="邮箱">✉️</button>
+  </div>
+</div>
+
+<!-- 社交媒体 -->
+<div class="about-section social-sec">
+  <h3 class="about-sec-title">社交媒体</h3>
+  <div class="social-list">
+    <a href="#" class="social-row">
+      <span class="social-row-icon">📕</span>
+      <span class="social-row-name">小红书</span>
+      <span class="social-row-arrow">›</span>
+    </a>
+    <a href="#" class="social-row">
+      <span class="social-row-icon">🎵</span>
+      <span class="social-row-name">抖音</span>
+      <span class="social-row-arrow">›</span>
+    </a>
+    <a href="#" class="social-row">
+      <span class="social-row-icon">📢</span>
+      <span class="social-row-name">公众号</span>
+      <span class="social-row-arrow">›</span>
+    </a>
+    <a href="#" class="social-row">
+      <span class="social-row-icon">📺</span>
+      <span class="social-row-name">Bilibili</span>
+      <span class="social-row-arrow">›</span>
+    </a>
+    <a href="#" class="social-row">
+      <span class="social-row-icon">✉️</span>
+      <span class="social-row-name">电子邮箱</span>
+      <span class="social-row-arrow">›</span>
+    </a>
+  </div>
+</div>
+
+<!-- 一些照片 -->
+<div class="about-section photo-sec">
+  <h3 class="about-sec-title">一些照片</h3>
+  <div class="photo-wall">
+    <div class="photo-wall-item" aria-label="照片 1">🖼️</div>
+    <div class="photo-wall-item" aria-label="照片 2">🖼️</div>
+    <div class="photo-wall-item" aria-label="照片 3">🖼️</div>
+    <div class="photo-wall-item" aria-label="照片 4">🖼️</div>
+    <div class="photo-wall-item" aria-label="照片 5">🖼️</div>
+    <div class="photo-wall-item" aria-label="照片 6">🖼️</div>
+  </div>
+</div>
+
+<!-- Tab 切换 -->
+<div class="tab-nav" id="personalTabNav">
+  <button class="tab-btn active" data-tab="track">轨迹</button>
+  <button class="tab-btn" data-tab="schedule">日程</button>
+</div>
+
+<!-- Tab 内容 -->
+<div class="tab-content" id="personalTabContent">
+  <!-- 轨迹面板 -->
+  <div class="tab-panel active" id="tab-track">
+    <div class="track-grid" id="trackGrid">
+      <button class="track-card" data-category="weight" aria-label="体重">
+        <span class="track-card-icon">⚖️</span>
+        <span class="track-card-label">体重</span>
+      </button>
+      <button class="track-card" data-category="excretion" aria-label="排泄">
+        <span class="track-card-icon">🚽</span>
+        <span class="track-card-label">排泄</span>
+      </button>
+      <button class="track-card" data-category="food" aria-label="美食">
+        <span class="track-card-icon">🍴</span>
+        <span class="track-card-label">美食</span>
+      </button>
+      <button class="track-card" data-category="reading" aria-label="阅读">
+        <span class="track-card-icon">📚</span>
+        <span class="track-card-label">阅读</span>
+      </button>
+      <button class="track-card" data-category="inspiration" aria-label="灵感">
+        <span class="track-card-icon">💡</span>
+        <span class="track-card-label">灵感</span>
+      </button>
+      <button class="track-card" data-category="mood" aria-label="心情">
+        <span class="track-card-icon">😊</span>
+        <span class="track-card-label">心情</span>
+      </button>
+    </div>
+
+    <!-- 子类别详情 -->
+    <div class="track-detail" id="detail-weight" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">⚖️ 体重</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05.01</span><span>60.5 kg</span></div>
+        <div class="track-entry"><span class="track-date">2025.04.01</span><span>61.2 kg</span></div>
+        <div class="track-entry"><span class="track-date">2025.03.01</span><span>62.0 kg</span></div>
+      </div>
+    </div>
+    <div class="track-detail" id="detail-excretion" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">🚽 排泄</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05.10</span><span>正常</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.09</span><span>正常</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.08</span><span>轻微不适</span></div>
+      </div>
+    </div>
+    <div class="track-detail" id="detail-food" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">🍴 美食</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05.09</span><span>发现了一家超好吃的日式拉面店！</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.05</span><span>自己做了提拉米苏，成功~</span></div>
+        <div class="track-entry"><span class="track-date">2025.04.28</span><span>和朋友去吃了新开的火锅</span></div>
+      </div>
+    </div>
+    <div class="track-detail" id="detail-reading" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">📚 阅读</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05</span><span>《挪威的森林》— 村上春树</span></div>
+        <div class="track-entry"><span class="track-date">2025.04</span><span>《活着》— 余华</span></div>
+      </div>
+    </div>
+    <div class="track-detail" id="detail-inspiration" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">💡 灵感</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05.10</span><span>想做一个每日打卡的小工具</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.03</span><span>可以考虑把穿搭做一个季节合集</span></div>
+      </div>
+    </div>
+    <div class="track-detail" id="detail-mood" style="display:none;">
+      <button class="back-btn">&larr; 返回</button>
+      <h3 class="detail-title">😊 心情</h3>
+      <div class="track-entries">
+        <div class="track-entry"><span class="track-date">2025.05.10</span><span>😊 今天天气超好，心情也很棒</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.08</span><span>😐 有点疲惫，需要好好休息</span></div>
+        <div class="track-entry"><span class="track-date">2025.05.05</span><span>🥳 收到了一份惊喜礼物！</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 日程面板 -->
+  <div class="tab-panel" id="tab-schedule">
+    <div class="schedule-wrap">
+      <div class="schedule-add">
+        <label for="taskInput" class="sr-only">添加新任务</label>
+        <input type="text" id="taskInput" class="task-input" placeholder="添加新任务..." maxlength="200">
+        <button id="taskAddBtn" class="task-add-btn">添加</button>
+      </div>
+      <ul class="task-list" id="taskList" role="list"></ul>
+    </div>
+  </div>
+</div>
+
+<footer class="footer"><p>Made with love</p></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
